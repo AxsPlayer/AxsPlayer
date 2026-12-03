@@ -1,36 +1,52 @@
-### Kexi / 柯西
-
-**会用 AI，把事做成。**
-
-Agent 与应用开发者，目前在上海。做交付，写内容；也可约咨询或内训。
-
-Building agents and personal products.
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AxsPlayer&theme=github-dark&hide_border=true&locale=zh_Hans" />
-  <img alt="GitHub 连续贡献" src="https://streak-stats.demolab.com/?user=AxsPlayer&theme=github-light&hide_border=true&locale=zh_Hans" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Kexi / 柯西 — 把 Agent 从 Demo 做到上线" src="./assets/header-light.svg" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AxsPlayer&theme=github-dark&hide_border=true&area=true&radius=8&custom_title=%E8%BF%91%2031%20%E5%A4%A9&line=3fb950&point=3fb950&area_color=3fb950" />
-  <img alt="近 31 天的 GitHub 贡献" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AxsPlayer&theme=github-light&hide_border=true&area=true&radius=8&custom_title=%E8%BF%91%2031%20%E5%A4%A9" />
-</picture>
+<br>
 
-#### 现在
+我是柯西，在上海做 Agent 与 AI 应用。我关注 Agent 从 Demo 走到线上的那一段：架构怎么定、效果怎么评、出了问题怎么查、账单怎么降。
 
-- 把 Agent 落地经验写成可复用的内容与选题
-- 正在把一部分项目清理后开源
+写代码，也写内容，把一线踩过的坑整理成别人能直接复用的方法。
 
-#### 关注的问题
+<br>
 
-- Agent 架构设计
-- 评测集与回归
-- 轨迹分析与线上排障
-- 成本与延迟优化
+### 作品
 
-#### 最近在写
+第一批项目正在整理，开源后会放在这里。
 
-- [Claude如何一句话做出3A游戏](https://www.xiaohongshu.com/explore/6af74882000000001b01f8fc) · 小红书，2026-11-14
-- [一个关于Claude上市的故事](https://www.xiaohongshu.com/explore/6af73d820000000024032a5c) · 小红书，2026-11-14
-- [公开热度最狠的10个MCP和Skill](https://www.xiaohongshu.com/explore/6ae3740f0000000007038ed8) · 小红书，2026-10-30
-- [Opus 5.5 哪家最划算？7 平台从夯到拉](https://www.xiaohongshu.com/explore/6ad19744000000001c02cdf1) · 小红书，2026-10-17
+<!--
+项目上线后，按这个格式添加（每个项目一行，最多 3～4 个）：
+
+| | |
+|:--|:--|
+| **[项目名](https://github.com/AxsPlayer/repo)** | 一句话说清它解决什么问题。 |
+-->
+
+<br>
+
+### 我在研究的问题
+
+| | |
+|:--|:--|
+| **Agent 架构** | 什么时候需要多 Agent，什么时候一个循环就够 |
+| **评测与回归** | 改了一行 prompt，怎么确认整体没有变差 |
+| **轨迹分析与排障** | 线上出错时，从轨迹里定位是哪一步出了问题 |
+| **成本与延迟** | 效果不降的前提下，把账单和等待时间降下来 |
+
+<br>
+
+### 最近在写
+
+`2026-11-14` &nbsp; [Claude 如何一句话做出 3A 游戏](https://www.xiaohongshu.com/explore/6af74882000000001b01f8fc)<br>
+`2026-11-14` &nbsp; [一个关于 Claude 上市的故事](https://www.xiaohongshu.com/explore/6af73d820000000024032a5c)<br>
+`2026-10-30` &nbsp; [公开热度最高的 10 个 MCP 与 Skill](https://www.xiaohongshu.com/explore/6ae3740f0000000007038ed8)<br>
+`2026-10-17` &nbsp; [Opus 5.5 哪家最划算：7 个平台横评](https://www.xiaohongshu.com/explore/6ad19744000000001c02cdf1)
+
+<br>
+
+### 合作
+
+帮团队把 Agent 从原型推到上线：架构评审、评测体系搭建、线上排障与降本。也做企业内训。
+
+联系：[498100059@qq.com](mailto:498100059@qq.com)
