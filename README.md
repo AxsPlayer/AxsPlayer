@@ -9,19 +9,18 @@
 
 写代码，也写内容，把一线踩过的坑整理成别人能直接复用的方法。
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/trace-dark.svg">
+  <img alt="一次 Agent 运行的轨迹示意：plan、tool、eval、ship" src="./assets/trace-light.svg" width="100%">
+</picture>
+
 <br>
 
 ### 作品
 
-第一批项目正在整理，开源后会放在这里。
-
-<!--
-项目上线后，按这个格式添加（每个项目一行，最多 3～4 个）：
-
-| | |
-|:--|:--|
-| **[项目名](https://github.com/AxsPlayer/repo)** | 一句话说清它解决什么问题。 |
--->
+<!-- projects:start -->
+第一批项目正在整理，开源后会自动出现在这里。
+<!-- projects:end -->
 
 <br>
 
@@ -38,10 +37,12 @@
 
 ### 最近在写
 
+<!-- writing:start -->
 `2026-11-14` &nbsp; [Claude 如何一句话做出 3A 游戏](https://www.xiaohongshu.com/explore/6af74882000000001b01f8fc)<br>
 `2026-11-14` &nbsp; [一个关于 Claude 上市的故事](https://www.xiaohongshu.com/explore/6af73d820000000024032a5c)<br>
 `2026-10-30` &nbsp; [公开热度最高的 10 个 MCP 与 Skill](https://www.xiaohongshu.com/explore/6ae3740f0000000007038ed8)<br>
 `2026-10-17` &nbsp; [Opus 5.5 哪家最划算：7 个平台横评](https://www.xiaohongshu.com/explore/6ad19744000000001c02cdf1)
+<!-- writing:end -->
 
 <br>
 
